@@ -6644,6 +6644,7 @@ bcsu	取样
 bct	聚
 bctb	鄹
 bctc	出双入对
+bctf	取等
 bctg	聚生
 bcth	取自
 bcti	聚
@@ -45376,6 +45377,7 @@ hwte	齿盘
 hwte	频分复用
 hwtf	此伏彼起
 hwtl	具备
+hwtm	具身
 hwtr	瞧我
 hwts	齿条
 hwtu	齿科
@@ -91666,6 +91668,7 @@ rbrw	推了推
 rbrx	报批
 rbry	提出批评
 rbry	提出抗议
+rbs	折耳根
 rbsf	提出要求
 rbsg	报酬
 rbsh	拙朴
@@ -116619,8 +116622,8 @@ txgn	自绝于民
 txgo	利比亚
 txgo	赞比亚
 txgo	延绵不断
-txgq	系列
 txgq	繁殖
+txgq	系列
 txgq	毓
 txgq	每列
 txgq	等级不够
@@ -122115,10 +122118,10 @@ uqsa	奖框
 uqsd	交椅
 uqsd	交棒
 uqsf	资材
-uqsg	资本
 uqsg	酱
-uqsg	奖杯
+uqsg	资本
 uqsg	交配
+uqsg	奖杯
 uqsg	奖酬
 uqsh	交相
 uqsq	桨橹
@@ -143174,8 +143177,8 @@ yfti	毫无知觉
 yfti	毫无征兆
 yftj	诸
 yftj	读得
-yftk	讲和
 yftk	计程
+yftk	讲和
 yftp	庄稼
 yftp	鹰击长空
 yftr	读物
@@ -144382,8 +144385,8 @@ yivw	主流媒体
 yiwd	就做
 yiwd	应做
 yiwe	广泛使用
-yiwf	就会
 yiwf	应付
+yiwf	就会
 yiwf	应会
 yiwg	夜深人静
 yiwg	就拿
