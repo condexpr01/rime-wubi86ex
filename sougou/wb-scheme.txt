@@ -774,7 +774,7 @@ admw	期内
 admw	其内
 admy	项
 admy	若凡
-adn	藏
+adn	茂
 adn	节奏性
 adn	芬太尼
 adna	藏民
@@ -785,8 +785,8 @@ adng	苦情
 adnj	藏在心里
 adnn	藏书
 adnn	项羽
-adnt	茂
 adnt	藏
+adnt	茂
 adnt	节奏性
 adnt	若属
 adnx	芬太尼
@@ -1476,8 +1476,8 @@ afpw	落地窗
 afpy	落地实施
 afq	鞠
 afq	墓志铭
-afqb	芫
 afqb	芜
+afqb	芫
 afqe	菱角
 afqg	鞋印
 afqk	著名
@@ -2140,14 +2140,12 @@ aiax	勤学苦练
 aiax	蒙汗药
 aiay	落荒
 aib	范
-aib	医学院
 aibb	范
 aibf	东陵
 aibj	东阳
 aibk	荣誉出品
 aibm	落聘
 aibn	落了
-aibp	医学院
 aibp	英法联军
 aibp	东辽
 aibs	东阿
@@ -2184,8 +2182,8 @@ aidy	医学奇迹
 aie	菹
 aiea	薄膜
 aied	蒸汽朋克
-aiee	东鹏
 aiee	落月
+aiee	东鹏
 aief	落脚
 aieg	菹
 aieq	薄脆
@@ -2393,6 +2391,7 @@ aisq	蒲柳
 aisr	薄板
 aisr	落棉
 aisr	东涂西抹
+aiss	落木
 aiss	东森
 aiss	东林
 aiss	东麓
@@ -2488,11 +2487,11 @@ aiye	蒗
 aiyi	东京
 aiyi	莫测高深
 aiym	英汉词典
-aiyn	落户
 aiyn	茫
-aiyn	荣誉证书
+aiyn	落户
 aiyn	蒲扇
 aiyn	落肩
+aiyn	荣誉证书
 aiys	东床
 aiyt	东施
 aiyt	蒲州
@@ -3868,8 +3867,8 @@ apcg	其实难副
 apcw	蒙难
 apcy	蒙骗
 apd	菪
-apdf	菪
 apdf	荣辱
+apdf	菪
 apdg	萤石
 apdg	蒙古
 apdg	荣威
@@ -4382,8 +4381,8 @@ aqtm	警笛
 aqtm	警徽
 aqtn	莸
 aqto	获悉
-aqto	获释
 aqto	荻
+aqto	获释
 aqtp	功名利禄
 aqtq	警衔
 aqtr	艾特
@@ -4602,7 +4601,6 @@ ashf	葙
 ashh	基本上
 asi	基本法
 asia	蘸满
-asib	艺术学院
 asic	卧槽泥马
 asid	茶楼酒肆
 asif	基本法
@@ -4808,7 +4806,6 @@ athw	翘盼
 ati	共和党
 ati	工程学
 atia	蓬江
-atib	工程学院
 atic	医治
 atie	药物滥用
 atie	蓬溪
@@ -4990,8 +4987,8 @@ au	燕
 au	工资
 au	期间
 aua	荓
+aua	葱姜蒜
 auab	菩萨
-auaf	蒋某
 auaf	葱姜蒜
 auah	攻关项目
 auah	翘首期盼
@@ -5053,7 +5050,6 @@ auh	东北虎
 auha	东北虎
 aui	共产党
 aui	东帝汶
-auib	工商学院
 auig	工资水平
 auig	区间测速
 auih	邯郸学步
@@ -5196,8 +5192,8 @@ avae	切菜
 avah	切牙
 avaj	切莫
 avaj	薅草
-avav	切切
 avav	萧萧
+avav	切切
 avaw	切花
 avay	若即若离
 avb	艽
@@ -6122,7 +6118,6 @@ ayc	茺
 ayce	蓄能
 aycq	茺
 ayd	斯诺克
-aydb	苏州码子
 aydc	蔚为大观
 aydg	荒古
 aydi	芒硝
@@ -6481,7 +6476,6 @@ bbha	子虚
 bbhg	出了点事
 bbhh	子目
 bbhj	耳聪目明
-bbib	孔子学院
 bbih	子波
 bbii	子孙满堂
 bbiy	子洲
@@ -7457,8 +7451,8 @@ birl	孔雀舞
 biry	防治措施
 bis	出洋相
 bisc	孙权
-bish	出洋相
 bish	丞相
+bish	出洋相
 biso	防水材料
 bisy	隔海相望
 bisy	隔水相望
@@ -8231,7 +8225,6 @@ bofh	耿直
 bofy	职业教育
 bogp	职业玩家
 bogu	职业素养
-boib	职业学院
 bois	职业学校
 boqi	阿米尔汗
 bora	出类拔萃
@@ -11505,7 +11498,6 @@ cnhn	巴
 cnhv	马眼
 cnhw	马具
 cni	鸡尾酒
-cnib	戏剧学院
 cnip	巴掌
 cnip	马掌
 cniq	鸡蛋灌饼
@@ -11896,7 +11888,6 @@ crbn	通气孔
 crbn	能近取譬
 crce	驴年马月
 crce	又白又胖
-crcg	双拼双形
 crcn	又气又恨
 crcq	又气又急
 crcu	又气又羞
@@ -13088,8 +13079,8 @@ dddf	磊
 dddf	砥砺奋进
 dddf	有悲有喜
 dddf	大悲大喜
-dddg	石灰石
 dddg	大厨
+dddg	石灰石
 dddg	大厂
 dddg	大三
 dddg	硬碰硬
@@ -13103,9 +13094,9 @@ dddj	大碍
 dddl	靥
 dddm	大面
 dddm	大而
+dddn	砺
 dddn	有感而发
 dddn	大成
-dddn	砺
 dddp	大碗
 dddq	飙
 ddds	大厅
@@ -13258,12 +13249,12 @@ ddht	成百上千
 ddhv	大眼
 ddhw	大龄
 ddi	厌
-ddia	万古流芳
-ddia	大漠
 ddia	大江
+ddia	大漠
+ddia	万丈光芒
+ddia	万古流芳
 ddia	大港
 ddia	套汇
-ddia	万丈光芒
 ddic	大汉
 ddic	大泽
 ddid	大湖
@@ -14418,8 +14409,8 @@ dfni	威士忌酒
 dfnj	刳
 dfnl	大韩民国
 dfnn	肆无忌惮
-dfnn	威士忌
 dfnn	匏
+dfnn	威士忌
 dfns	有无必要
 dfns	大地飞歌
 dfnt	破坏性
@@ -14855,10 +14846,10 @@ dggl	古画
 dggl	太平天国
 dggm	三两
 dggn	威武不屈
-dggo	三亚
 dggo	威严
-dggo	三来
 dggo	古来
+dggo	三亚
+dggo	三来
 dggo	三晋
 dggp	三来一补
 dggr	三天不打
@@ -15138,7 +15129,7 @@ dgra	硬扛
 dgra	石拱
 dgrb	古拙
 dgrc	三反
-dgrd	三排
+dgrd	威振
 dgrd	有形损耗
 dgre	耍弄手腕
 dgrf	硬质
@@ -15308,6 +15299,7 @@ dguy	三门
 dguy	三更半夜
 dgv	威
 dgvb	三好
+dgvc	威怒
 dgvd	三姑
 dgvd	三五好友
 dgve	三奶
@@ -15653,8 +15645,8 @@ dhjt	彗星
 dhjv	存照
 dhjw	有些时候
 dhjx	有点紧张
-dhk	丰
 dhk	砧
+dhk	丰
 dhkc	在吗
 dhkd	丰顺
 dhkg	砧
@@ -17179,9 +17171,9 @@ dmqc	非同儿戏
 dmqg	压岁钱
 dmqg	耍钱
 dmqh	而外
-dmqi	古典乐
 dmqi	布尔
 dmqi	而乐
+dmqi	古典乐
 dmqm	碳钢
 dmqn	面包
 dmqn	砚
@@ -17660,8 +17652,8 @@ dntf	万千
 dntf	成行
 dntf	盛赞
 dntf	成千
-dntg	有性生殖
 dntg	万籁
+dntg	有性生殖
 dnth	成片
 dnth	奋发向上
 dnth	成算
@@ -20238,7 +20230,6 @@ dydq	太爽
 dydr	太原
 dydt	有言在先
 dydt	有说有笑
-dydt	百度百科
 dydv	百试百灵
 dydw	有高有低
 dydy	太太
@@ -20261,7 +20252,6 @@ dyfh	太直
 dyfh	矿盐
 dyfh	存亡未卜
 dyfj	矿井
-dyfl	百度地图
 dyfn	碎块
 dyfn	矿场
 dyfp	太过
@@ -20269,7 +20259,6 @@ dyfq	太远
 dyfr	三言二拍
 dyft	太老
 dyft	奉为圭臬
-dyft	百度云盘
 dyfw	丈夫
 dyfw	有市无价
 dyfy	矿坑
@@ -20283,7 +20272,6 @@ dygd	百读不厌
 dygd	三房两厅
 dygd	三房一厅
 dygg	砫
-dygg	百度一下
 dygg	奇迹再现
 dygg	确认一下
 dygh	太正
@@ -20340,10 +20328,8 @@ dyis	矿渣
 dyis	太渣
 dyis	碎渣
 dyit	太少
-dyit	在京举行
-dyiy	非主流
 dyiy	太浪
-dyiy	灰度测试
+dyiy	非主流
 dyj	在这里
 dyjc	太紧
 dyjd	态度明确
@@ -20352,7 +20338,6 @@ dyjf	在这里
 dyjg	丈量
 dyjg	太师
 dyjh	太早
-dyjj	奇迹暖暖
 dyjm	太帅
 dyjq	太晚
 dyjt	太监
@@ -20378,11 +20363,9 @@ dylu	布衣黔首
 dylx	太累
 dym	有主见
 dymd	成语典故
-dymk	百度贴吧
 dymm	矿山
 dymq	太岁
 dymq	有主见
-dymt	百度网盘
 dymw	碎肉
 dyn	态
 dyna	碥
@@ -20398,7 +20381,6 @@ dyng	太懒
 dyng	太刁
 dyni	碎屑
 dynj	太慢
-dynj	百度快照
 dynj	大魔导师
 dynn	太快
 dyno	大为恼火
@@ -20429,7 +20411,6 @@ dypb	古文字
 dypf	太守
 dypf	有识之士
 dypf	戍守
-dyph	百度视频
 dypj	奉为神明
 dypn	太密
 dypp	大方之家
@@ -20462,7 +20443,6 @@ dyqy	太久
 dyra	太抠
 dyrd	成语接龙
 dyrf	矿质
-dyrf	百度搜索
 dyrg	太后
 dyrh	太牛
 dyri	矿泉
@@ -20472,7 +20452,6 @@ dyrr	太白
 dyru	太拼
 dyrv	态势
 dyrv	太热
-dyry	百度推广
 dysc	成为可能
 dysd	太棒
 dyse	太极
@@ -20514,12 +20493,10 @@ dytr	奇迹般的
 dyts	尤为重要
 dyts	太笨
 dytt	成熟稳重
-dytu	百度知道
 dytu	态度很差
 dytv	态度很好
 dyty	胡言乱语
 dyty	万语千言
-dyty	百度翻译
 dyuc	矿冶
 dyuc	太痛
 dyud	太差
@@ -20594,7 +20571,6 @@ dyyb	太离谱了
 dyyd	在这方面
 dyym	太高
 dyym	太庙
-dyym	百度词典
 dyys	矿床
 dyys	太麻
 dyyt	布朗族
@@ -20603,7 +20579,6 @@ dyyv	太郎
 dyyw	大庭广众
 dyyx	太玄
 dyyy	太广
-dyyy	百度文库
 e	有
 e	月
 e	服务器
@@ -20872,6 +20847,7 @@ ecou	肥料
 ecpt	肥宅
 ecpu	肥实
 ecqg	肥鱼
+ecqn	肥饶
 ecqt	胎儿
 ecqt	肥猪
 ecqt	肥猫
@@ -24051,6 +24027,7 @@ fbwk	地堡
 fbwk	地保
 fbwk	专职人员
 fbwl	截了个图
+fbwn	地僻
 fbwn	无限公司
 fbwt	干了什么
 fbwu	地位
@@ -24702,7 +24679,6 @@ fdhs	远大目标
 fdhu	顽石点头
 fdi	老太婆
 fdib	城池
-fdib	无码流出
 fdid	震源
 fdig	增砖添瓦
 fdih	老太婆
@@ -25552,7 +25528,6 @@ fgcu	地下通道
 fgcy	夫妻双方
 fgd	老一辈
 fgdb	过一辈子
-fgdc	无理码
 fgdc	博友
 fgdc	二码
 fgdd	十大
@@ -25582,6 +25557,7 @@ fgdn	地下三层
 fgdq	干爽
 fgdt	地下有知
 fgdw	幸不辱命
+fgdy	干碎
 fgdy	十丈
 fge	博
 fgec	干肥
@@ -26305,7 +26281,6 @@ fhcw	超验
 fhcy	坡
 fhcy	赶驴
 fhcy	过目难忘
-fhcy	二步验证
 fhdc	起码
 fhdc	超雄
 fhdd	盐碱
@@ -27389,8 +27364,8 @@ fivq	未婚
 fivq	求婚
 fivq	南沙群岛
 fivs	墚
-fivv	卖淫嫖娼
 fivv	嫠妇
+fivv	卖淫嫖娼
 fiwa	求借
 fiwb	求他
 fiwd	未做
@@ -27876,6 +27851,7 @@ fkg	埕
 fkga	鼓弄
 fkgd	露天
 fkgg	埕
+fkgg	鼓瑟
 fkgk	喜事
 fkgo	喜恶
 fkgr	露珠
@@ -29348,6 +29324,7 @@ fqaf	声名鹊起
 fqag	元凶巨恶
 fqah	无邪
 fqai	远东
+fqak	无惑
 fqal	无功
 fqal	无菌
 fqaq	均获
@@ -31393,7 +31370,6 @@ fuwu	坊间传闻
 fuwv	无痛分娩
 fuww	丧人
 fuwx	专门化
-fuxd	二次编码
 fuxg	丧母
 fuxk	增强
 fuxy	博闻强记
@@ -31588,10 +31564,10 @@ fwaq	无人区
 fwau	真伪莫辨
 fwaw	零花
 fwb	老爷子
-fwbb	老爷子
 fwbb	夫子
-fwbb	坏分子
+fwbb	老爷子
 fwbb	二傻子
+fwbb	坏分子
 fwbb	颠倒阴阳
 fwbf	零陵
 fwbg	才会出现
@@ -32511,7 +32487,6 @@ gahw	刑具
 gaia	开满
 gaia	刑满
 gaia	开港
-gaib	理工学院
 gaic	武汉
 gaic	开浚
 gaid	开源
@@ -33289,10 +33264,10 @@ gdaw	不在其位
 gday	不厌其详
 gday	蚕蔟
 gdb	一辈子
-gdbb	一辈子
 gdbb	天子
-gdbb	下辈子
 gdbb	蚕子
+gdbb	一辈子
+gdbb	下辈子
 gdbe	天阴
 gdbf	天际
 gdbg	麦克阿瑟
@@ -33425,7 +33400,6 @@ gdgr	恶有恶报
 gdgr	两鬓斑白
 gdgs	不太一样
 gdgs	不太理想
-gdgt	王码五笔
 gdgt	事态严重
 gdgt	现在不行
 gdgt	不太严重
@@ -33711,8 +33685,8 @@ gdtf	天竺
 gdtf	不太行
 gdtg	天生
 gdtg	天籁
-gdtg	正确处理
 gdtg	天秤
+gdtg	正确处理
 gdth	一大片
 gdth	带在身上
 gdti	蚕箔
@@ -35584,9 +35558,9 @@ ggut	一首
 gguu	刑事判决
 gguw	一闪
 gguw	一准
-gguy	一六
 gguy	一门
 gguy	一闹
+gguy	一六
 ggv	一开始
 ggv	还不如
 ggva	珍珠奶茶
@@ -35928,8 +35902,8 @@ ghgk	政事
 ghgk	正副
 ghgn	正与
 ghgn	一些事情
-ghgo	下来
 ghgo	焉
+ghgo	下来
 ghgp	一瞑不视
 ghgq	下列
 ghgr	琥珀
@@ -40070,8 +40044,8 @@ gqit	死海
 gqit	死活
 gqit	现金流入
 gqiw	列举
-gqiy	𬍛
 gqiy	遨游
+gqiy	𬍛
 gqj	列
 gqja	残暴
 gqje	裂
@@ -41079,7 +41053,6 @@ gtgi	不知死活
 gtgj	来处不易
 gtgk	不算事
 gtgl	珞珈
-gtgl	五笔画
 gtgl	一重一轻
 gtgm	班得瑞
 gtgn	玩得开心
@@ -41170,7 +41143,6 @@ gtlg	不利因素
 gtlj	一片黑暗
 gtlk	麦加
 gtll	麦田
-gtll	五笔加加
 gtln	璁
 gtlp	一笑置之
 gtlq	天香国色
@@ -41213,7 +41185,6 @@ gtpf	一箭之地
 gtpf	平生之志
 gtpg	不稳定
 gtpg	敷衍塞责
-gtpg	五笔字型
 gtpi	不智之举
 gtpm	一得之见
 gtpn	不稳定性
@@ -41258,7 +41229,6 @@ gtrr	不知所措
 gtrr	严重损失
 gtrs	正版授权
 gtrt	严重缺乏
-gtru	五笔拼音
 gtrx	不知所终
 gtry	政策措施
 gtry	不知所为
@@ -43061,7 +43031,6 @@ haca	虎劲
 hacn	彪马
 hact	虚骄
 hacy	瞒骗
-hadc	虎码
 hadd	虚套
 hadf	虚夸
 hadg	虎威
@@ -43787,8 +43756,8 @@ hhic	上涌
 hhie	上浮
 hhig	上清
 hhii	点点滴滴
-hhii	上水
 hhii	止水
+hhii	上水
 hhii	占卜婆婆
 hhij	止渴
 hhim	目测
@@ -46095,14 +46064,12 @@ ibhh	池上
 ibhh	湿了眼眶
 ibhj	滍
 ibi	涵
-ibi	学院派
 ibib	涵
 ibib	滋阴潜阳
 ibid	浮出水面
 ibii	池水
 ibim	涵洞
 ibip	尝了尝
-ibir	学院派
 ibir	滋阴清热
 ibit	洱海
 ibiv	池沼
@@ -46423,8 +46390,8 @@ idew	尖脸
 idey	潜在用户
 idf	涯
 idfb	源地
-idff	涯
 idff	溽
+idff	涯
 idff	没有去过
 idfh	源起
 idfk	淡而无味
@@ -47043,12 +47010,12 @@ ifid	澎湖
 ifid	兴趣浓厚
 ifig	污渍
 ifig	汗渍
+ifii	潮水
+ifii	潜水
 ifii	污水
 ifii	汗水
-ifii	潜水
-ifii	潮水
-ifii	尘沙
 ifii	汁水
+ifii	尘沙
 ifij	潮湿
 ifij	污浊
 ifij	汗漫
@@ -48149,7 +48116,6 @@ ihpv	涉案
 ihpv	小安
 ihpw	小穴
 ihpw	小窝
-ihpw	小鹤
 ihpw	小窗
 ihpw	泪容
 ihpy	小视
@@ -50575,7 +50541,6 @@ ipcd	党参
 ipce	浣熊
 ipce	沉勇
 ipci	少之又少
-ipcr	小鹤双拼
 ipcy	常驻
 ipd	𬒈
 ipda	演砸
@@ -50865,7 +50830,6 @@ ipnn	涫
 ipnn	党羽
 ipnn	学书
 ipnr	深怕
-ipnr	小鹤飞扬
 ipnt	党性
 ipnu	学习
 ipnu	演习
@@ -51057,7 +51021,6 @@ ipud	觉着
 ipue	学前
 ipue	堂前
 ipuf	深闺
-ipug	小鹤音形
 ipuh	滓
 ipui	溶冰
 ipuj	深意
@@ -51227,8 +51190,8 @@ iqaw	满负荷
 iqay	光芒
 iqay	泜
 iqay	逃荒
-iqb	光
 iqb	汹
+iqb	光
 iqbb	光子
 iqbb	小儿子
 iqbb	溜子
@@ -52493,11 +52456,11 @@ itid	渊源
 itid	海涛
 itie	潲
 itif	浩瀚
-itif	洗尘
-itif	法律法规
-itif	海潮
 itif	渐行渐远
 itif	活法
+itif	海潮
+itif	洗尘
+itif	法律法规
 itig	洗漱
 itig	洗清
 itih	浩渺
@@ -52527,11 +52490,11 @@ itis	海河
 itis	洛河
 itit	洗涤
 itit	洗洗
-itit	活活
+itit	省省
 itit	泛泛
 itit	浩浩
-itit	省省
 itit	活泛
+itit	活活
 itit	浑身湿透
 itiu	海洋
 itiu	海润
@@ -53146,8 +53109,8 @@ iuit	小道消息
 iuiu	滋润
 iuiu	洋溢
 iuiu	滴滴
-iuiu	润润
 iuiu	滚滚
+iuiu	润润
 iuiu	洋洋
 iuiv	学弟学妹
 iuiw	澜沧
@@ -53853,8 +53816,8 @@ iws	涨停板
 iwsa	混合模式
 iwsc	浴桶
 iwsf	兴桂
-iwsg	消化酶
 iwsg	举杯
+iwsg	消化酶
 iwsr	涨停板
 iwsu	兴校
 iwsv	举要
@@ -54599,7 +54562,6 @@ jahc	蟒皮
 jaht	蚜
 jai	𬟽
 jaia	暴洪
-jaib	师范学院
 jaih	晓波
 jaih	蜡泪
 jaim	蜡油
@@ -59534,8 +59496,8 @@ kexo	呼朋引类
 kexw	呼朋引伴
 key	吸
 keye	忠肝义胆
-keyy	吸
 keyy	啄
+keyy	吸
 kf	叶
 kf	只需
 kf	听过
@@ -60193,8 +60155,8 @@ khbb	中子
 khbb	路子
 khbb	蹄子
 khbb	嘴子
-khbc	中取
 khbc	蹑
+khbc	中取
 khbd	跟随
 khbg	中卫
 khbg	中耳
@@ -60330,8 +60292,8 @@ khfa	路霸
 khfa	中塔
 khfb	跪地
 khfc	跑去
-khfc	跳动
 khfc	跂
+khfc	跳动
 khfc	中去
 khfc	跑动
 khfc	躁动
@@ -61303,8 +61265,8 @@ kikh	吵嘴
 kiki	吵吵
 kiki	嗨嗨
 kiki	咣咣
-kikk	吸尘器
 kikk	吵骂
+kikk	吸尘器
 kikk	哨口
 kikm	唢呐
 kikx	嗨哟
@@ -61895,7 +61857,6 @@ kkuk	患部
 kkuk	口部
 kkul	咄嗟立办
 kkuq	口交
-kkuq	咪咕音乐
 kkus	串亲
 kkut	骂道
 kkuu	吵吵闹闹
@@ -66395,9 +66356,9 @@ lkkt	回响
 lkld	加固
 lklf	回转
 lklf	圆转
-lklg	回国
-lklg	驾车
 lklg	回车
+lklg	驾车
+lklg	回国
 lklk	圆圆
 lklk	回回
 lklk	加加
@@ -66710,12 +66671,12 @@ lll	田
 lll	团团转
 lll	黑黝黝
 llld	田畴
-lllf	团团转
-lllf	黑黝黝
 lllf	田园
-lllf	连轴转
 lllf	男团
+lllf	团团转
 lllf	黑黢黢
+lllf	黑黝黝
+lllf	连轴转
 llll	团团圆圆
 llll	田
 lllm	罍
@@ -67304,7 +67265,6 @@ lqiy	连锁酒店
 lqj	蜀
 lqjl	罗曼
 lqju	蜀
-lqkd	四角号码
 lqkf	罗嗦
 lqkh	鸭嘴
 lqkk	罗口
@@ -68237,12 +68197,10 @@ lwhj	办公桌
 lwhj	四仙桌
 lwhk	界点
 lwhw	轮齿
-lwi	办
 lwi	囚
-lwib	软件学院
+lwi	办
 lwif	办法
 lwii	输水
-lwij	四个小时
 lwim	轮滑
 lwim	输油
 lwip	办学
@@ -68256,7 +68214,6 @@ lwj	界
 lwjh	轮虫
 lwjj	界
 lwjn	输电
-lwjr	四个坚持
 lwjv	办照
 lwjy	办公电话
 lwk	黑命贵
@@ -68265,11 +68222,8 @@ lwkh	黑命贵
 lwkj	轮唱
 lwkk	轮品
 lwkl	界别
-lwl	软件园
-lwld	软件界面
 lwlf	轮转
 lwlf	办置
-lwlf	软件园
 lwlg	囚车
 lwlg	轮辐
 lwlk	轮回
@@ -69288,8 +69242,8 @@ mfth	雕版
 mfth	赌牌
 mftj	赌
 mftl	财务
-mftm	周身
 mftm	赎身
+mftm	周身
 mftr	财物
 mftt	财
 mftu	财税
@@ -70680,15 +70634,15 @@ mqht	刚睡
 mqhv	网眼
 mqhw	飓
 mqhx	见此
-mqi	风
 mqi	冈
+mqi	风
 mqia	刚满
 mqia	购汇
 mqid	风涛
 mqid	风源
 mqid	风急浪大
-mqif	风潮
 mqif	风尘
+mqif	风潮
 mqih	风波
 mqii	风水
 mqii	风沙
@@ -70698,9 +70652,9 @@ mqim	风洞
 mqip	刚学
 mqiq	风光
 mqit	网海
+mqiy	风浪
 mqiy	风流
 mqiy	网游
-mqiy	风浪
 mqiy	风急浪高
 mqiy	同名小说
 mqj	刚
@@ -70902,9 +70856,9 @@ mqty	刚入
 mqty	岁入
 mqu	岁
 mqua	购并
-mqub	风闻
 mqub	见闻
 mqub	网瘾
+mqub	风闻
 mquc	风瘫
 mqud	网关
 mqud	赡养
@@ -71953,7 +71907,6 @@ mxgf	网络环境
 mxgo	冈比亚
 mxgp	网络带宽
 mxgx	由弱到强
-mxib	财经学院
 mxic	网络游戏
 mxij	网络流量
 mxiy	网络小说
@@ -72420,7 +72373,7 @@ naym	民调
 nayn	展望
 nayn	民房
 nayn	民望
-nayo	民变
+nayo	异变
 nayp	以攻为守
 nayp	改革方案
 nayp	民膏
@@ -72677,7 +72630,6 @@ ndae	惰
 ndai	以大欺小
 ndal	居功
 ndal	情感世界
-ndap	性感荷官
 ndap	忧劳
 ndb	发达了
 ndbd	情感障碍
@@ -74245,8 +74197,8 @@ nkuu	壁立
 nkuv	劈
 nkuv	嬖
 nkuv	嬖妾
-nkuy	璧
 nkuy	譬
+nkuy	璧
 nkvg	心口如一
 nkvk	譬如
 nkvl	民贵君轻
@@ -75276,7 +75228,6 @@ nrrf	蛋白质
 nrri	发挥失常
 nrrq	怕的
 nrrq	怕鬼
-nrru	快手抖音
 nrrv	怕热
 nrrw	迅捷斥候
 nrrw	情报搜集
@@ -76862,7 +76813,6 @@ nyi	尺
 nyi	惊
 nyi	民主党
 nyia	惊鸿
-nyib	民族学院
 nyid	心尖
 nyid	惊涛
 nyie	心浮
@@ -76872,8 +76822,8 @@ nyif	心潮
 nyig	迟滞
 nyii	民主党派
 nyii	民主法治
-nyip	民主党
 nyip	惊觉
+nyip	民主党
 nyip	以党
 nyir	改良派
 nyir	民主法制
@@ -78845,6 +78795,7 @@ orew	数据采集
 org	粕
 org	煌
 orgg	煌
+orgt	燃舞五笔
 orh	炘
 orii	烘托渲染
 orit	粗制滥造
@@ -78877,6 +78828,7 @@ ortg	数据处理
 ortr	数据丢失
 ortu	煤气管道
 oru	煤气站
+orug	燃舞音形
 oruh	煤气站
 orux	数据总线
 orvt	数据录入
@@ -79588,7 +79540,6 @@ pah	宦
 pahh	宦
 pahh	宧
 pahi	宽频
-paib	社区学院
 paim	宽敞
 pait	宽泛
 pait	宦海
@@ -80739,8 +80690,8 @@ pgj	宣
 pgj	冥王星
 pgje	写明
 pgjf	定时
-pgjg	定量
 pgjg	宣
+pgjg	定量
 pgjj	定日
 pgjt	冥王星
 pgjt	寒来暑往
@@ -82695,8 +82646,8 @@ pufh	褂
 pufh	袆
 pufh	初起
 pufi	补救
-pufj	褚
 pufj	襦
+pufj	褚
 pufj	被埋
 pufk	裸露
 pufk	袒露
@@ -83010,8 +82961,8 @@ pusf	补票
 pusf	袖标
 pusg	补丁
 push	宰相
-pusi	补档
 pusi	襟
+pusi	补档
 pusj	被查
 pusj	初查
 pusk	初哥
@@ -83533,7 +83484,6 @@ pwfq	空无
 pwft	穿孝
 pwfu	窘境
 pwfu	补偏救弊
-pwfw	社会地位
 pwfy	宣传教育
 pwfy	窑坑
 pwg	窒
@@ -89291,8 +89241,6 @@ qtdf	狂奔
 qtdg	猎犬
 qtdg	狼犬
 qtdg	锤石
-qtdg	猫厂
-qtdg	狼厂
 qtdh	锋
 qtdh	犹在
 qtdh	猎艳
@@ -89657,8 +89605,8 @@ qtqs	多种多样
 qtqs	猎杀
 qtqs	狙杀
 qtqt	狠狠
-qtqt	狐狸
 qtqt	狼狈
+qtqt	狐狸
 qtqt	狰狞
 qtqt	猜猜
 qtqt	逛逛
@@ -90035,9 +89983,6 @@ quhq	独立战争
 quhu	解决战斗
 quhv	锐眼
 qui	儿童学
-quib	独立学院
-quib	外交学院
-quib	铁道学院
 quic	独立游戏
 quid	镜湖
 quie	昏头涨脑
@@ -90838,8 +90783,8 @@ qygk	卵囊
 qygl	狂放不羁
 qygn	铭记于心
 qygq	卵裂
-qygw	锦衣玉食
 qygw	勿施于人
+qygw	锦衣玉食
 qygw	争论不休
 qygy	铭记不忘
 qyh	名义上
@@ -90855,7 +90800,6 @@ qyi	勺
 qyi	印度洋
 qyia	镶满
 qyia	希望渺茫
-qyib	外语学院
 qyic	久治
 qyif	留法
 qyif	灸法
@@ -92463,8 +92407,8 @@ rdrn	撩拨
 rdrn	拔擢
 rdrn	捧在手心
 rdrq	排的
-rdrq	拉布拉多
 rdrq	所有的
+rdrq	拉布拉多
 rdrs	排打
 rdrt	拜托
 rdrt	手牵手
@@ -94527,8 +94471,8 @@ riis	打水漂
 riis	挡酒
 riiv	挑染
 riiw	朱雀
-riiy	反潮流
 riiy	泉流
+riiy	反潮流
 rij	排水量
 rije	挑明
 rijg	排水量
@@ -94647,6 +94591,7 @@ riud	挑头
 riuk	朱总
 riuq	欣赏音乐
 riut	挡道
+riut	朱颜
 riuy	朱门
 riuy	搅闹
 riv	挡
@@ -95043,7 +94988,6 @@ rkhp	探听虚实
 rkhv	扣眼
 rkhy	捉
 rkia	扣满
-rkib	舞蹈学院
 rkif	操法
 rkii	年味渐浓
 rkip	操演
@@ -97010,7 +96954,6 @@ rqgo	换来
 rqgo	掐灭
 rqgq	掐死
 rqgq	抵死
-rqgt	搜狗五笔
 rqgv	换妻
 rqgv	拖儿带女
 rqgv	携儿带女
@@ -97200,7 +97143,6 @@ rqrq	魑魅
 rqrt	换手
 rqrt	挽手
 rqrt	鬼手
-rqru	搜狗拼音
 rqrv	换热
 rqrv	拘执
 rqrw	年久失修
@@ -97371,8 +97313,8 @@ rral	白莲
 rran	逝世
 rrap	指挥若定
 rraq	抓获
+rraq	白鸥
 rraq	白芍
-rraq	白区
 rrat	控制工程
 rrat	控制芯片
 rrat	白薇
@@ -99318,7 +99260,6 @@ rulk	拉回
 rulk	接回
 rulk	接驾
 rulk	拉架
-rull	拼音加加
 rulp	接连
 rulp	报效国家
 rulp	的旁边
@@ -99357,7 +99298,6 @@ runh	接收
 runi	拉尿
 runn	批准书
 runo	拉屎
-runr	抖音快手
 runt	白头发
 runt	热塑性
 runt	摘发
@@ -102918,11 +102858,11 @@ sgng	酌情
 sgng	本司
 sgng	西屋
 sgnm	本届
-sgnn	配
-sgnn	本书
 sgnn	朽
+sgnn	配
 sgnn	本已
 sgnn	本局
+sgnn	本书
 sgnn	丁巳
 sgnt	酸性
 sgnt	配发
@@ -103192,8 +103132,8 @@ sguj	本章
 sguj	西单
 sguj	醋意
 sguk	西部
-sguk	本部
 sguk	醅
+sguk	本部
 sgum	西端
 sguq	本次
 sguq	西郊
@@ -103503,9 +103443,9 @@ shrd	相扰
 shre	相拥
 shrf	相持
 shrf	朴质
-shrh	相扑
-shrh	相看
 shrh	想看
+shrh	相看
+shrh	相扑
 shrk	相扣
 shrm	相投
 shrp	相近
@@ -103769,7 +103709,6 @@ sjgk	松紧带
 sjgx	查毒
 sjhk	查点
 sji	标题党
-sjib	机电学院
 sjid	可是没有
 sjig	查清
 sjii	酣畅淋漓
@@ -104546,8 +104485,8 @@ sote	楼盘
 sote	楼船
 soth	楼牌
 sotk	枯燥乏味
-sou	杰
 sou	粟
+sou	杰
 soue	楼前
 souf	楼兰
 soug	楼盖
@@ -104783,7 +104722,6 @@ squi	攀冰
 squj	权钱交易
 squj	权色交易
 squq	攀交
-squq	酷狗音乐
 squs	攀亲
 squu	桃色新闻
 sqvf	构建
@@ -105002,8 +104940,8 @@ sryn	板房
 srys	板床
 srys	棉麻
 sryt	檄
-sryy	檄文
 sryy	柝
+sryy	檄文
 ss	林
 ss	想想
 ss	梦想
@@ -105813,8 +105751,8 @@ suru	相关报道
 surv	校招
 surw	西部牛仔
 sury	可逆反应
-sus	榇
 sus	樽
+sus	榇
 sus	机关枪
 susa	可亲可敬
 susa	椪柑
@@ -107334,8 +107272,8 @@ tcyd	笃诚
 tcyg	私语
 tcyg	行驶证
 tcym	私设
-tcyn	长颈鹿
 tcyn	私房
+tcyn	长颈鹿
 tcyo	私谈
 tcyt	私话
 tcyu	怎能说
@@ -107873,10 +107811,10 @@ tdth	短处
 tdth	自顾自
 tdth	各有特点
 tdth	筹算
-tdtj	智利
+tdtj	乱得
 tdtj	矫
 tdtj	甜香
-tdtj	乱得
+tdtj	智利
 tdtk	短程
 tdtk	第三种
 tdtl	徘徊
@@ -107956,9 +107894,9 @@ tduq	甜酱
 tduq	生存斗争
 tdus	敌酋
 tdut	知道
-tdut	各奔前程
 tdut	短道
 tdut	重大决策
+tdut	各奔前程
 tdut	很有关系
 tdut	很大关系
 tduu	重大疾病
@@ -108535,8 +108473,8 @@ teyh	租让
 teyl	盘库
 teym	航
 teyn	租房
-teyn	租户
 teyn	舫
+teyn	租户
 teyo	航迹
 teyp	透亮
 teyq	舣
@@ -108653,8 +108591,8 @@ tfdh	先在
 tfdh	丢在
 tfdh	行在
 tfdi	靠耩
-tfdj	先辈
 tfdj	千百
+tfdj	先辈
 tfdj	笔走龙蛇
 tfdj	行辈
 tfdk	靠右
@@ -108796,9 +108734,9 @@ tfgm	毛刺
 tfgm	千两
 tfgn	千瓦
 tfgn	知无不尽
-tfgo	躲起来
 tfgo	等来
 tfgo	先来
+tfgo	躲起来
 tfgo	算起来
 tfgq	行列
 tfgq	先烈
@@ -108889,10 +108827,10 @@ tfj	篝
 tfja	毛蚶
 tfjc	先贤
 tfjc	选贤
-tfjf	德里
+tfjf	千里
 tfjf	篝
 tfjf	午时
-tfjf	千里
+tfjf	德里
 tfjg	先是
 tfjg	简直是
 tfjg	等量
@@ -108936,12 +108874,12 @@ tfkg	千吨
 tfkg	行号
 tfkh	选中
 tfkh	行踪
-tfkh	行距
 tfkh	行路
 tfkh	先遣
 tfkh	等距
 tfkh	毛躁
 tfkh	先跟
+tfkh	行距
 tfkk	等品
 tfkk	街口
 tfkk	造口
@@ -109148,9 +109086,8 @@ tfqg	丢钱
 tfqg	选印
 tfqh	等外
 tfqh	靠外
-tfqi	行销
 tfqi	行乐
-tfqi	智者乐水
+tfqi	行销
 tfqi	行锁
 tfqk	造句
 tfqk	第二名
@@ -109332,11 +109269,11 @@ tfth	选自
 tfth	选片
 tfth	科教片
 tfth	智者千虑
-tftj	奥地利
 tftj	箸
 tftj	毛利
 tftj	先得
 tftj	等得
+tftj	奥地利
 tftk	行程
 tftk	选种
 tftk	第二种
@@ -109645,9 +109582,9 @@ tfyt	先进设备
 tfyt	移动设备
 tfyt	行旅
 tfyt	行诈
-tfyu	先说
-tfyu	行廉
 tfyu	靠谱
+tfyu	行廉
+tfyu	先说
 tfyv	待诏
 tfyw	午夜
 tfyw	选谁
@@ -109839,8 +109776,8 @@ tgfw	秘不示人
 tgfy	特殊教育
 tgfy	和平协议
 tgg	得不到
-tgga	重型
 tgga	重开
+tgga	重型
 tgga	生死与共
 tggb	入不敷出
 tggd	第一天
@@ -111159,10 +111096,8 @@ tiaj	长河落日
 tiaq	自治区
 tiaq	生活区
 tiaw	科学著作
-tib	科学院
 tibb	臭小子
 tibi	稍逊
-tibp	科学院
 ticu	备尝艰辛
 tidd	稍大
 tidd	积小成大
@@ -112401,7 +112336,6 @@ tlrn	血氧
 tlrn	血气
 tlrq	科罗拉多
 tlru	血拼
-tlru	微软拼音
 tlru	智力投资
 tls	很轻松
 tlsg	血本
@@ -112430,8 +112364,6 @@ tlts	篾条
 tltv	生男生女
 tlty	第四季度
 tlu	衅
-tlu	德黑兰
-tluf	德黑兰
 tluf	衅
 tlug	血症
 tluh	血站
@@ -113189,8 +113121,8 @@ toma	释典
 tomg	釉
 tomm	翻山
 tomq	秋风
-ton	悉
 ton	愁
+ton	悉
 tonc	愁惨
 tong	释怀
 tong	愁怀
@@ -113200,8 +113132,8 @@ tonn	翻书
 tonn	行业发展
 tonr	簖
 tont	翻悔
-tonu	愁
 tonu	悉
+tonu	愁
 tonu	翻飞
 tonx	悉尼
 tony	悉心
@@ -114890,7 +114822,6 @@ ttdu	我很愿意
 ttdw	千秋万代
 ttdy	长篇大论
 ttdy	稳重大方
-ttdy	自行百度
 tte	怎么用
 ttee	笑貌
 ttee	矮矮胖胖
@@ -115277,7 +115208,6 @@ ttuj	各种问题
 ttuk	笑问
 ttum	笔端
 ttuq	特等奖
-ttuq	千千音乐
 ttus	千千阙歌
 ttut	笑颜
 ttut	笑道
@@ -115364,11 +115294,11 @@ ttyc	笔译
 ttyd	等等方面
 ttyf	怎么讲
 ttyf	怎么读
-ttyg	各自为政
-ttyg	造物主
 ttyg	笑语
-ttyg	先行离开
+ttyg	造物主
 ttyg	自行调整
+ttyg	先行离开
+ttyg	各自为政
 ttyh	各自为战
 ttyi	自适应
 ttyi	我很高兴
@@ -116146,8 +116076,8 @@ twas	各分东西
 twat	私人医生
 tway	自食其言
 twb	矮个子
-twbb	矮个子
 twbb	稚子
+twbb	矮个子
 twbj	自作聪明
 twbm	答出
 twbn	签了
@@ -118619,8 +118549,8 @@ uebm	前出
 uebp	前院
 uebw	剪除
 uec	并且能
-ueca	前戏
 ueca	前驱
+ueca	前戏
 uece	毅勇
 uece	并且能
 ueck	前台
@@ -118953,8 +118883,8 @@ uffd	闺
 uffd	斗垮
 uffd	辩才无碍
 ufff	装填
-uffg	斗士
 uffg	壮士
+uffg	斗士
 uffg	半寸
 uffg	兰坪
 uffg	并无二致
@@ -119048,8 +118978,8 @@ ufjs	半颗
 ufjt	半晌
 ufjx	意志坚强
 ufjy	半影
-ufk	半
 ufk	斗
+ufk	半
 ufka	闻者足戒
 ufkg	半吨
 ufkh	闭嘴
@@ -119348,7 +119278,6 @@ ugd	美
 ugd	闰
 ugd	闩
 ugdc	病友
-ugdc	音形码
 ugdd	凄厉
 ugdd	并不存在
 ugde	盖有
@@ -119911,7 +119840,7 @@ uhug	送上门来
 uhuh	丫丫
 uhuh	站站
 uhul	差点意思
-uhum	疲敝
+uhum	疲弊
 uhup	闭目养神
 uhuq	站姿
 uhus	半睡半醒
@@ -119945,10 +119874,8 @@ uiaw	普洱茶
 uiaw	冰茶
 uiax	资源节约
 uiay	资源共享
-uib	商学院
 uibb	冰溜子
 uibf	前沿阵地
-uibp	商学院
 uicj	资治通鉴
 uid	并没有
 uidb	美洲大陆
@@ -120392,9 +120319,9 @@ ujrh	童年
 ujri	单挑
 ujri	效果拉满
 ujrl	单摆
-ujrn	交易所
-ujrn	单据
 ujrn	意气
+ujrn	单据
+ujrn	交易所
 ujrp	音控
 ujrr	韵白
 ujrs	单打
@@ -120544,8 +120471,8 @@ ujyc	意译
 ujyd	竭诚
 ujye	童谣
 ujye	单衣
-ujyf	交易市场
 ujyf	音读
+ujyf	交易市场
 ujyf	将遇良才
 ujyg	韵语
 ujyg	单证
@@ -121088,7 +121015,6 @@ ulpp	靖国神社
 ulps	立国之本
 ulps	前车之覆
 ulpu	曾被
-ulpu	美国之音
 ulpw	兽窟
 ulpy	曾祖
 ulq	背黑锅
@@ -121934,7 +121860,6 @@ uqhx	将此
 uqi	浆
 uqi	门外汉
 uqia	交汇
-uqib	音乐学院
 uqic	门外汉
 uqid	资源
 uqif	效法
@@ -122538,7 +122463,6 @@ ushq	半框眼镜
 ushv	亲眼
 usi	闲
 usia	新港
-usib	美术学院
 usic	单机游戏
 usic	闲汉
 usid	新源
@@ -123455,7 +123379,6 @@ uuhu	新闻频道
 uui	北部湾
 uui	北美洲
 uui	北冰洋
-uuib	新闻学院
 uuif	立法
 uuig	闲着没事
 uuih	疮痍满目
@@ -129885,8 +129808,8 @@ wffw	坐地起价
 wffy	侍
 wffy	人才培训
 wffy	仲裁协议
-wfg	仁
 wfg	仕
+wfg	仁
 wfga	传开
 wfga	人老珠黄
 wfga	侍弄
@@ -130242,9 +130165,9 @@ wfuq	会将
 wfuq	儒将
 wfus	祭奠
 wfus	会亲
+wfut	会疼
 wfut	传道
 wfut	供求关系
-wfut	会疼
 wfuu	传阅
 wfuw	人均产值
 wfux	传递
@@ -131353,8 +131276,8 @@ wgyj	岔开话题
 wgyj	公正廉明
 wgyl	合为
 wgyl	倒库
-wgym	全市
 wgym	登高
+wgym	全市
 wgyn	登记
 wgyn	仁至义尽
 wgyn	癸亥
@@ -132564,9 +132487,9 @@ wmwg	催命
 wmwg	欲购从速
 wmwg	催债
 wmwg	侧倒
+wmwi	倜傥
 wmwi	人山人海
 wmwi	依山傍水
-wmwi	倜傥
 wmwk	催促
 wmwm	佩佩
 wmwm	催催
@@ -134095,7 +134018,6 @@ wsrr	体魄
 wsrr	倒要看看
 wsrt	分析报告
 wsrt	借机报复
-wsru	谷歌拼音
 wsrv	体热
 wsry	分配制度
 wss	傈
@@ -134694,9 +134616,8 @@ wtrf	信息披露
 wtrg	伤兵
 wtrg	任丘
 wtrg	依我看来
-wtrh	依我看
 wtrh	余年
-wtrh	八年
+wtrh	依我看
 wtrh	途牛
 wtri	人生哲学
 wtri	什么看法
@@ -134775,9 +134696,9 @@ wttf	八千
 wttf	斜靠
 wttf	凭靠
 wttf	傻等
+wttg	余生
 wttg	信息管理
 wttg	信息处理
-wttg	余生
 wtth	作息
 wtth	伤处
 wtti	信息科学
@@ -135956,8 +135877,8 @@ wwgg	伦琴
 wwgh	坐下
 wwgh	从政
 wwgh	从下
-wwgi	从不
 wwgi	俭
+wwgi	从不
 wwgi	人不
 wwgj	偷
 wwgj	伦理
@@ -137942,9 +137863,9 @@ wyyw	贪腐
 wyyw	公序良俗
 wyyx	禽畜
 wyyx	体育训练
-wyyy	信访
 wyyy	食言
 wyyy	雠
+wyyy	信访
 wyyy	偏方
 wyyy	人文主义
 wyyy	分离主义
@@ -138372,6 +138293,7 @@ xctu	疑难重症
 xctv	经委
 xcuc	经痛
 xcud	经卷
+xcue	弘毅
 xcue	经前
 xcui	经验交流
 xcuj	经意
@@ -140135,7 +140057,6 @@ xpty	编写程序
 xpua	缩并
 xpud	缩减
 xpud	缩头
-xpva	丝袜奶茶
 xpvx	贯穿始终
 xpw	缩
 xpwd	约定俗成
@@ -140785,8 +140706,8 @@ xttx	丝竹管弦
 xtty	终篇
 xtu	终
 xtub	维和部队
-xtud	统筹兼顾
 xtud	张着
+xtud	统筹兼顾
 xtud	乡关
 xtuj	乡间
 xtuj	乡音
@@ -141580,8 +141501,8 @@ xxso	绝缘材料
 xxsr	纤维板
 xxsr	丝棉
 xxss	幽禁
-xxss	组织机构
 xxss	幽梦
+xxss	组织机构
 xxsw	红缨枪
 xxt	缴费处
 xxta	毕升
@@ -143825,8 +143746,8 @@ ygww	主从
 ygww	主理人
 ygww	这不仅仅
 ygwy	主食
-ygwy	记不住
 ygwy	证伪
+ygwy	记不住
 ygwy	永不分离
 ygxc	毫不费劲
 ygxe	评级
@@ -144385,8 +144306,8 @@ yivw	主流媒体
 yiwd	就做
 yiwd	应做
 yiwe	广泛使用
-yiwf	应付
 yiwf	就会
+yiwf	应付
 yiwf	应会
 yiwg	夜深人静
 yiwg	就拿
@@ -145721,9 +145642,9 @@ ynfq	户均
 ynfq	永无
 ynfr	毫发无损
 ynft	记者
-ynft	摩尼教
 ynft	亡者
 ynft	望都
+ynft	摩尼教
 ynfu	文以载道
 ynfw	主导地位
 ynfw	毫发无伤
@@ -147775,8 +147696,8 @@ ytfk	诰
 ytfk	旗鼓
 ytfl	高德地图
 ytfn	放声
-ytfp	放过
 ytfp	庭
+ytfp	放过
 ytfp	谢过
 ytfq	诜
 ytfq	这么远
@@ -148466,8 +148387,8 @@ yung	说情
 yunn	说书
 yunn	说快
 yunr	房前屋后
-yuny	详尽
 yuny	说尽
+yuny	详尽
 yuo	谱
 yuoj	谱
 yup	谛
@@ -148553,8 +148474,8 @@ yuvb	说好
 yuvb	说她
 yuvf	说那
 yuvg	这门婚事
-yuvo	廉
 yuvo	谦
+yuvo	廉
 yuw	谥
 yuw	夜总会
 yuwb	说他
@@ -148760,8 +148681,8 @@ yvw	谀
 yvwa	唐代
 yvwf	康佳
 yvwg	鹒
-yvwi	庚
 yvwi	庾
+yvwi	庚
 yvwj	就好像是
 yvwm	赓
 yvwq	就好像
@@ -149674,9 +149595,9 @@ yygg	高度一致
 yygg	文文静静
 yygg	认识一下
 yygg	讨论一下
-yygh	议政
 yygh	方正
 yygh	廊下
+yygh	议政
 yygj	文理
 yygj	应该不是
 yygk	议事
